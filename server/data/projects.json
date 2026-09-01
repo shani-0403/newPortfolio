@@ -1,0 +1,65 @@
+[
+  {
+    "id": "bluetooth-remote-car",
+    "title": "Bluetooth Controlled Remote Car",
+    "subtitle": "Arduino, HC-05 Bluetooth module, L298N module",
+    "date": "Apr'26",
+    "featured": true,
+    "category": "Hardware & IoT",
+    "image": "/images/bluetooth_car.jpg",
+    "github": "https://github.com/shani-0403",
+    "bullets": [
+      "Designed and assembled a wireless remote-controlled car using Arduino, Bluetooth module, motor driver, DC motors and battery. Integrated all components to build a functional robotic vehicle.",
+      "Programmed Arduino to receive Bluetooth commands and control forward, backward, left and right movement. Implemented all the required control logic for smooth and responsive movement.",
+      "Integrated hardware components, completed circuit wiring, and performed testing and troubleshooting. Gained experience in building and testing a complete hardware-based project."
+    ],
+    "keyTechnologies": ["Arduino", "Bluetooth (HC-05)", "C/C++", "Motor Driver (L298N)", "DC Motors", "Circuit Wiring"],
+    "coursework": "ECE279 Coursework Project at Lovely Professional University"
+  },
+  {
+    "id": "algovision-visualizer",
+    "title": "AlgoVision — Algorithm Visualizer",
+    "subtitle": "Interactive DSA Sorting & Search Visualizer",
+    "date": "Mar'26",
+    "featured": true,
+    "category": "Software & Web",
+    "image": "/images/algovision.jpg",
+    "github": "https://github.com/shani-0403",
+    "bullets": [
+      "Engineered real-time interactive visualizer for core sorting algorithms (Bubble, Selection, Insertion, Merge, Quick Sort) with step-by-step state animations.",
+      "Built responsive controls for dynamic array size manipulation, speed throttling, and visual color cues for comparison vs swap states.",
+      "Reinforced algorithmic foundations and time-complexity analysis."
+    ],
+    "keyTechnologies": ["C/C++ Logic", "JavaScript", "HTML5 Canvas", "Algorithms"]
+  },
+  {
+    "id": "devpulse-dashboard",
+    "title": "DevPulse — Developer Analytics Dashboard",
+    "subtitle": "Real-Time Coding Practice & GitHub Metrics Tracker",
+    "date": "May'26",
+    "featured": true,
+    "category": "Software & Web",
+    "image": "/images/devpulse.jpg",
+    "github": "https://github.com/shani-0403",
+    "bullets": [
+      "Developed full-stack developer productivity dashboard tracking daily commit streaks, problem-solving stats, and language distributions.",
+      "Integrated interactive visual charts with lightweight API endpoints for seamless activity monitoring."
+    ],
+    "keyTechnologies": ["React", "Node.js", "Express", "REST API"]
+  },
+  {
+    "id": "smart-iot-monitor",
+    "title": "Smart IoT Environmental Monitor",
+    "subtitle": "Multi-Sensor Environmental Telemetry with Arduino",
+    "date": "Jun'26",
+    "featured": true,
+    "category": "Hardware & IoT",
+    "image": "/images/smart_iot.jpg",
+    "github": "https://github.com/shani-0403",
+    "bullets": [
+      "Constructed automated environmental sensing unit utilizing Arduino microcontroller coupled with thermal, humidity, and optical sensors.",
+      "Implemented serial data logging with threshold-based trigger alerts and status LED indicators."
+    ],
+    "keyTechnologies": ["Arduino", "Sensors", "C/C++", "Serial Telemetry"]
+  }
+]

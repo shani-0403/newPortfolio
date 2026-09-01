@@ -1,0 +1,11 @@
+{
+  "name": "shani-chauhan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-Stack Portfolio for Shani Chauhan — React + Vite Frontend & Node.js Express Backend",
+  "scripts": {
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  }
+}
