@@ -8,6 +8,9 @@ build/
 */dist/
 */build/
 
+# Submissions data
+server/submissions/*.json
+
 # Environment variables
 .env
 .env.local
